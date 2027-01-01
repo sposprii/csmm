@@ -67,3 +67,20 @@
 .sound-track[aria-pressed="true"],.sound-track:hover{border-color:var(--accent);background:#292c20}
 @media(max-width:850px){.murder-films{grid-template-columns:repeat(2,minmax(0,1fr))}.murder-details{grid-template-columns:repeat(3,minmax(0,1fr))}.sound-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.murder-films,.murder-clues{grid-template-columns:1fr}.murder-details{grid-template-columns:repeat(2,minmax(0,1fr))}.sound-grid{grid-template-columns:1fr}.murder-comparison .shot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Murder A01: original 16:9 video, event markers and audio provenance. */
+.murder-film .film-open{aspect-ratio:16/9}
+.a01-timing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 8px}
+.a01-timing>div{border:1px solid var(--line);border-radius:8px;background:#1a231d;min-width:0;padding:13px 10px}
+.a01-timing strong{display:block;color:var(--accent);font-size:clamp(17px,2.4vw,25px);line-height:1.2}
+.a01-timing span{display:block;margin-top:5px;font-size:14px;color:var(--muted)}
+.a01-credits{padding:12px 14px;margin:16px 0;border:1px solid var(--line);border-radius:7px;background:#171d19;font-size:14px}
+.a01-credits summary{cursor:pointer;color:var(--ink);font-weight:600}
+.a01-credits ul{list-style:none;padding:0;display:grid;gap:8px}
+.a01-credits li{padding:8px 0;border-top:1px solid var(--line)}
+.a01-credits li span{display:block;color:var(--muted)}
+.a01-credits a{color:var(--accent);overflow-wrap:anywhere}
+.a01-chapters:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 10px}
+@media(min-width:1000px){.release-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.a01-timing{gap:5px}.a01-timing>div{padding:10px 6px}.a01-timing span{font-size:12px}}
